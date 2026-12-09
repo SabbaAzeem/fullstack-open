@@ -1,0 +1,15 @@
+{
+  "name": "e-module-resolution",
+  "version": "1.0.0",
+  "description": "Just for testing",
+  "license": "ISC",
+  "author": "Saba Azeem",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "is-odd": "^3.0.1"
+  }
+}

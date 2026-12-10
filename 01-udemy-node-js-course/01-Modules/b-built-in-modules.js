@@ -1,7 +1,8 @@
 const fs = require("fs");
 try {
   const data = fs.readFileSync("01-udemy-node-js-course/00-hello-world/test.txt",'utf-8');
-  console.log(data);
+  console.log("Type of data: ",typeof(data));
+  console.log("Data: ",data);
 } catch (err) {
   console.error(err);
 }
@@ -12,13 +13,7 @@ try {
 
 
 // 2. What type of value does readFileSync() return in each case?
-// Hey my name is Saba Azeem.
-// My father name is Malik Muhammad Azeem.
-// My mother name is Bushra bibi.
-// I have 3 sisters and 2 brothers.
-// Their names are Iqra, Misbah, Zainab and brothers name are Ameer Ali and Abdul Kareem.
-// I love my family.
-// I love ALLAH first.
+// string
 
 
 // 3. What happens if the file doesn't exist?

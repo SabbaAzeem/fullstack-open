@@ -29,6 +29,8 @@ function calculateMonthlyTotal() {}
 - In 'expense-management' folder I'll create 'addExpense' and 'deleteExpense' file with these `addExpense()` and `deleteExpense()` functions in it.
 - In 'calculations' folder I'll create 'calculateTotal' and 'calculateMonthlyTotal' file with these `calculateTotal()` and `calculateMonthlyTotal()` functions in it.
 
+Note: This structure is only useful when I've less files, when no of files are increase then I'll move all related tasks in same file, like calculate related tasks in calculations.js file.
+
 
 ## Draw a small folder structure for your proposed solution.
 ```text

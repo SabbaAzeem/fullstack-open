@@ -1,7 +1,17 @@
 const fs = require("fs");
+const path = require("path");
+
+// It provides the address from 'root' to where we were standing in the terminal when we type node, where the user run the command.
+console.log("Process.cwd():",process.cwd());
+
+// It provides the address from 'root' to the directory where my current file is, relative to the script location, where the file lives.
+console.log("__dirname:",__dirname)
+
 try {
-  const data = fs.readFileSync("01-udemy-node-js-course/00-hello-world/test.txt",'utf-8');
+  const filePath= path.join(__dirname, 'b-notes.txt');
+  const data = fs.readFileSync(filePath);
   console.log("Type of data: ",typeof(data));
+  console.log("Buffer:",Buffer.isBuffer(data))
   console.log("Data: ",data);
 } catch (err) {
   console.error(err);
@@ -11,9 +21,12 @@ try {
 // 1. What happens if you remove "utf8" from readFileSync()?
 {/* <Buffer 48 65 79 20 6d 79 20 6e 61 6d 65 20 69 73 20 53 61 62 61 20 41 7a 65 65 6d 2e 0d 0a 4d 79 20 66 61 74 68 65 72 20 6e 61 6d 65 20 69 73 20 4d 61 6c 69 ... 211 more bytes> */}
 
+// 1.1: If the file contains text, why does Node.js not automatically return a string?
+
+
 
 // 2. What type of value does readFileSync() return in each case?
-// string
+// By default it return 'object' data type, and isBuffer return true, when I put 'encoding method' then it return 'string' and isBuffer false.
 
 
 // 3. What happens if the file doesn't exist?

@@ -12,11 +12,11 @@ console.log(__dirname);
 // Because JS engine in browser doesn't provide any require function automatically.
 
 
-// 3. What is the purpose of module?
-// To break JS code in small components.
+// 3. What is the purpose of module variable?
+// A reference to the current module, 'module.exports' used for defining what a module exports and makes available through 'require'.
 
 
 
 // 4. What do __filename and __dirname represent?
-// __filename represents file name of the current module.
-// __dirname represents folder name of the current module.
+// __filename represents the full path of the current module's file.
+// __dirname represents the directory path containing the current module.

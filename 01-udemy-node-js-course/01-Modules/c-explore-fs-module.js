@@ -28,8 +28,8 @@ async function logFile() {
 // Update in the file
 async function updateFile(){
   try{
-    const promise = await appendFile('01-udemy-node-js-course/01-Modules/test2.txt',"This is the updated line. ");
-    await promise;
+    const promise = appendFile('01-udemy-node-js-course/01-Modules/test2.txt',"This is the updated line. ");
+    // await promise;
   }catch(error){
     console.error("Error while update the file:",error)
   }
@@ -39,15 +39,21 @@ async function updateFile(){
 async function deleteFile(){
   try{
     const filePath = resolve('01-udemy-node-js-course/01-Modules','test2.txt');
-    const promise = await unlink(filePath);
+    const promise = unlink(filePath);
+    await promise;
     console.log("File deleted successfully.");
   }catch(error){
     console.error("Error while deleting the file:",error);
   }
 }
 
-//await writeNewFile();
+// await writeNewFile();
 // await logFile();
 // await updateFile();
 // await logFile();
-// await deleteFile();
+
+try{
+  await deleteFile();
+}catch(err){
+  console.error("Error while deleting the file:",err);
+}
